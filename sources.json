@@ -160,6 +160,8 @@
 "map-gowr.jpg": "{\"url\": \"https://static.wikia.nocookie.net/godofwar/images/9/9d/Svartalfheim_Map.png/revision/latest?cb=20221209184549\"}",
 "map-tpc.jpg": "{\"url\": \"https://static.wikia.nocookie.net/planet-crafter/images/6/6f/WorldMap_Sept24_labelled.png/revision/latest?cb=20240928043641\"}",
 "map-csgo.jpg": "{\"url\": \"https://static.wikia.nocookie.net/cswikia/images/e/e1/De_dust2_new_radar.png/revision/latest?cb=20171011133836\"}",
+"map-de.jpg": "{\"crop\": [0.02, 0.08, 0.99, 0.93], \"url\": \"https://static.wikia.nocookie.net/discoelysium_gamepedia_en/images/a/a3/Extended_Full_Map_of_Martinaise.jpeg/revision/latest?cb=20250820142903\"}",
+"map-poe2.jpg": "{\"crop\": [0, 0, 1, 0.955], \"url\": \"https://static.wikia.nocookie.net/eternitywiki/images/b/bd/Pillars_of_Eternity_II_Deadfire_world_map.png/revision/latest?cb=20180521163241\"}",
 "botw-hyrule-field-1.jpg": "{\"url\": \"https://i.ibb.co/Jz1db1T/1.png\"}",
 "botw-hyrule-field-2.jpg": "{\"url\": \"https://i.ibb.co/PNJXQD7/2.png\"}",
 "botw-hyrule-field-3.jpg": "{\"url\": \"https://i.ibb.co/Lt4WML2/3.png\"}",
@@ -1894,5 +1896,14 @@
 "aw1-elderwood-visitor-center.jpg": "{\"url\": \"https://static.wikia.nocookie.net/alanwake/images/4/4b/Visitor_Center.jpg/revision/latest?cb=20220513151345\"}",
 "dd1-pierres-du-courage.jpg": "{\"url\": \"https://static.wikia.nocookie.net/dragonsdogma/images/5/55/Dragon%27s_Dogma_-_Stones_of_Courage.jpg/revision/latest?cb=20130917030949\"}",
 "dd1-vieille-garnison.jpg": "{\"url\": \"https://static.wikia.nocookie.net/dragonsdogma/images/1/1f/Dragon%27s_Dogma_-_Old_Garrison.jpg/revision/latest?cb=20131007061641\"}",
-"lis-la-plage.jpg": "{\"url\": \"https://static.wikia.nocookie.net/life-is-strange/images/6/60/Beach_Ep_4.png/revision/latest?cb=20170925101619\"}"
+"lis-la-plage.jpg": "{\"url\": \"https://static.wikia.nocookie.net/life-is-strange/images/6/60/Beach_Ep_4.png/revision/latest?cb=20170925101619\"}",
+"de-whirling-in-rags.jpg": "{\"url\": \"https://static.wikia.nocookie.net/discoelysium_gamepedia_en/images/0/07/DE_Whirling_in_Rags_Exterior.png/revision/latest?cb=20191107135925\"}",
+"de-monument.jpg": "{\"url\": \"https://static.wikia.nocookie.net/discoelysium_gamepedia_en/images/f/f3/DE_Monument.png/revision/latest?cb=20220205112946\"}",
+"de-librairie.jpg": "{\"url\": \"https://static.wikia.nocookie.net/discoelysium_gamepedia_en/images/2/28/DE_Bookstore_Ext.png/revision/latest?cb=20191114205418\"}",
+"de-promenade.jpg": "{\"url\": \"https://static.wikia.nocookie.net/discoelysium_gamepedia_en/images/1/1f/Location-boardwalk-5.png/revision/latest?cb=20250817211250\"}",
+"de-batiment-feld.jpg": "{\"url\": \"https://static.wikia.nocookie.net/discoelysium_gamepedia_en/images/c/c9/Feld_building_mural.jpg/revision/latest?cb=20210426131207\"}",
+"poe2-sayuka.jpg": "{\"url\": \"https://static.wikia.nocookie.net/eternitywiki/images/8/8d/PE2_Sayuka.png/revision/latest?cb=20180602134120\"}",
+"poe2-tikawara.jpg": "{\"url\": \"https://static.wikia.nocookie.net/eternitywiki/images/1/1d/PE2_Tikawara_Shrine_Exterior.png/revision/latest?cb=20210417110042\"}",
+"poe2-neketaka.jpg": "{\"url\": \"https://static.wikia.nocookie.net/eternitywiki/images/7/70/PE2_Kahanga_Palace_Exterior.png/revision/latest?cb=20210408175645\"}",
+"poe2-portmaje.jpg": "{\"url\": \"https://static.wikia.nocookie.net/eternitywiki/images/f/f9/PE2_Port_Maje_Market.png/revision/latest?cb=20210422121900\"}"
 }
