@@ -166,6 +166,7 @@
 "map-fc2.jpg": "{\"url\": \"https://static.wikia.nocookie.net/farcry/images/c/cf/FC2_Leboa-Sako_factions_map.jpg/revision/latest?cb=20221228151653\"}",
 "map-hsr.jpg": "{\"crop\": [0.03, 0.03, 0.97, 0.97], \"url\": \"https://static.wikia.nocookie.net/houkai-star-rail/images/5/56/Map_%22Eternal_Holy_City%22_Okhema_Floor_1.png/revision/latest?cb=20250116192958\"}",
 "map-fable1.jpg": "{\"crop\": [0.08, 0.06, 0.92, 0.93], \"url\": \"https://static.wikia.nocookie.net/fable/images/1/1e/Fable_TLC_Map_New.png/revision/latest?cb=20250430232534\"}",
+"map-endm.jpg": "{\"crop\": [0, 0, 0.72, 1], \"url\": \"https://static.wikia.nocookie.net/enderlilies/images/c/ca/EM-Global-Map.jpg/revision/latest?cb=20260816194913\"}",
 "botw-hyrule-field-1.jpg": "{\"url\": \"https://i.ibb.co/Jz1db1T/1.png\"}",
 "botw-hyrule-field-2.jpg": "{\"url\": \"https://i.ibb.co/PNJXQD7/2.png\"}",
 "botw-hyrule-field-3.jpg": "{\"url\": \"https://i.ibb.co/Lt4WML2/3.png\"}",
@@ -2059,5 +2060,12 @@
 "tof-ht201-shelter.jpg": "{\"url\": \"https://static.wikia.nocookie.net/toweroffantasy/images/f/fc/Location_HT201_Shelter.PNG/revision/latest?cb=20230601162941\"}",
 "hk-hornet-sentinel.jpg": "{\"url\": \"https://static.wikia.nocookie.net/hollowknight/images/c/c5/Screenshot_HK_Hornet_Sentinel_01.png/revision/latest?cb=20200102140907\"}",
 "hk-sanctum-ame.jpg": "{\"url\": \"https://static.wikia.nocookie.net/hollowknight/images/c/c8/Screenshot_HK_Soul_Master_03.png/revision/latest?cb=20200124112240\"}",
-"hk-temple-oeuf-noir.jpg": "{\"url\": \"https://static.wikia.nocookie.net/hollowknight/images/4/4b/Screenshot_HK_Hollow_Knight_02.png/revision/latest?cb=20200102140054\"}"
+"hk-temple-oeuf-noir.jpg": "{\"url\": \"https://static.wikia.nocookie.net/hollowknight/images/4/4b/Screenshot_HK_Hollow_Knight_02.png/revision/latest?cb=20200102140054\"}",
+"endm-rooftop.jpg": "{\"url\": \"https://static.wikia.nocookie.net/enderlilies/images/7/74/Rooftop.jpg/revision/latest?cb=20250314145055\"}",
+"endm-central-plaza.jpg": "{\"url\": \"https://static.wikia.nocookie.net/enderlilies/images/5/5f/Central_Plaza.jpg/revision/latest?cb=20250314142015\"}",
+"endm-before-the-throne.jpg": "{\"url\": \"https://static.wikia.nocookie.net/enderlilies/images/e/e8/Before_the_Throne.jpg/revision/latest?cb=20250314141338\"}",
+"endm-ancient-resting-place.jpg": "{\"url\": \"https://static.wikia.nocookie.net/enderlilies/images/2/20/Ancient_Resting_Place.jpg/revision/latest?cb=20250314140427\"}",
+"endm-floral-cavern.jpg": "{\"url\": \"https://static.wikia.nocookie.net/enderlilies/images/9/93/Floral_Cavern.jpg/revision/latest?cb=20250314143618\"}",
+"endm-central-room.jpg": "{\"url\": \"https://static.wikia.nocookie.net/enderlilies/images/c/c1/Central_Room.jpg/revision/latest?cb=20250314142120\"}",
+"endm-abandoned-attuner-tent.jpg": "{\"url\": \"https://static.wikia.nocookie.net/enderlilies/images/8/84/Abandoned_Attuner_Tent.jpg/revision/latest?cb=20250314135929\"}"
 }
